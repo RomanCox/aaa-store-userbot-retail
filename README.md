@@ -12,6 +12,10 @@
 ```bash
 ssh h99447@vh154.hoster.by -p22
 ```
+или
+```bash
+ssh mobile-time-hoster
+```
 
 ### 2. Перейти в директорию проекта
 ```bash
